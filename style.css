@@ -1,0 +1,95 @@
+img{;
+    border: 1px solid coral;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    style-font: italic;
+    background: white;
+    margin-top: 30px;
+    margin-right: auto;
+    margin-bottom: 50px;
+    margin-left: auto;
+    border-radius: 15px;
+    padding: 15px 10px 20px 25px;
+    width: 1000px;
+    max-width: 700px;
+    height: 330px;
+    objectif-fit: cover;
+
+
+
+
+   carte-produit{
+        width: 320px
+        padding: 20px 15px 10px 25px;
+        border: 1px solid #ddd;
+        margin: 40px auto;
+        border-radius: 15px;
+        background: white;
+        box-shadow: o 5px 15px rgba(0, 0, 0, 0.2);
+        overflow: hidden;
+
+   } 
+    
+     
+}
+h2{
+   font-weight: bold;
+    height: 60px;
+    margin: 0 0 10;
+    font-size: 18px;
+    text-align: center;
+    color: black;
+    
+}
+body{
+    
+    background-color: #f5f5f5;
+    weight:100px;
+    height: 150px;
+    font-weihgt: normal;
+    margin: o;
+    padding: 20px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+button{
+    padding: 8px 25px;
+    border-radius: 10px;
+    backgroung: rgba(0, 162, 255, 0.733);
+    color: rgba(255, 255, 255, 0);
+    border: 1px solid coral;
+    width: 100%;
+    padding: 8px;
+    cursor: pointer;
+
+button:hover{
+   background:#34495e;
+}
+prix{
+    color: red;
+    font-size: 50px;
+    font-weight: bold;
+    padding: 20px
+}
+
+}
+
+h3{
+    padding: 30px;
+    margin:20px;
+    weight: 50px;
+    height: 45px;
+div{
+    border: 1px solid whitesmoke;
+    border-radius: 5px;
+}
+}
+p{
+    font-size: 19px;
+    margin: 0 0 15px;
+    border: 2px solid rgba(90, 10, 10, 0.267);
+    border-radius: 5px;
+    line-height: 1.5;
+    color: #444;
+    
+}
